@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>zipper-split_teeth-15.png</filename>
+	<path>E:\EoL_detection\test\images\zipper-split_teeth-15.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1024</width>
+		<height>1024</height>
+		<depth>1</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>zipper</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>411</xmin>
+			<ymin>6</ymin>
+			<xmax>598</xmax>
+			<ymax>1012</ymax>
+		</bndbox>
+	</object>
+</annotation>

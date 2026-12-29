@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+*.zip
+*.tar*
+*.7z
+dataset/
+datasets/
+data/
+MVTec-EOL/

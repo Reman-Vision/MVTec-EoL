@@ -12,3 +12,5 @@ dataset/
 datasets/
 data/
 MVTec-EOL/
+test/
+trainval/

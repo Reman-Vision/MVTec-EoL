@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>screw-181.png</filename>
+	<path>E:\EoL_detection\trainval\images\screw-181.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1024</width>
+		<height>1024</height>
+		<depth>1</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>screw</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>112</xmin>
+			<ymin>165</ymin>
+			<xmax>908</xmax>
+			<ymax>858</ymax>
+		</bndbox>
+	</object>
+</annotation>

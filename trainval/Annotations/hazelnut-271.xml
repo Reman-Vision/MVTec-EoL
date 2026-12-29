@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>hazelnut-271.png</filename>
+	<path>E:\EoL_detection\trainval\images\hazelnut-271.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1024</width>
+		<height>1024</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>hazelnut</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>180</xmin>
+			<ymin>200</ymin>
+			<xmax>845</xmax>
+			<ymax>844</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>toothbrush-71.png</filename>
+	<path>E:\EoL_detection\trainval\images\toothbrush-71.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1024</width>
+		<height>1024</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>toothbrush</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>307</xmin>
+			<ymin>34</ymin>
+			<xmax>722</xmax>
+			<ymax>988</ymax>
+		</bndbox>
+	</object>
+</annotation>

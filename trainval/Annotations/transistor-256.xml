@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>transistor-256.png</filename>
+	<path>E:\EoL_detection\trainval\images\transistor-256.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1024</width>
+		<height>1024</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>transistor</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>242</xmin>
+			<ymin>187</ymin>
+			<xmax>751</xmax>
+			<ymax>905</ymax>
+		</bndbox>
+	</object>
+</annotation>
